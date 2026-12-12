@@ -1,8 +1,15 @@
 # Арман Тахмазян | Разработка приложений
 
-Развиваю собственные проекты для Windows, веба и Unity. Занимаюсь проектированием функциональности, пользовательскими сценариями, архитектурой, тестированием и последовательным улучшением продуктов.
+Разрабатываю настольные и веб-приложения. В проектах уделяю особое внимание архитектуре, работе с данными, системным интеграциям и проверке пользовательских сценариев. Работаю над собственными проектами для macOS, Windows и веба и техническими прототипами в Unity.
 
 ## Проекты
+
+### [Atelier — локальный редактор визуальных публикаций для macOS](https://github.com/armanfightman/Atelier-Showcase)
+**Swift · SwiftUI · AppKit · WebKit · TypeScript · React · Konva · MCP**
+
+Редактирование серий карточек, пакетное заполнение шаблонов, сохранение ручных правок при смене оформления и экспорт изображений. Собственный формат `.atelier`, общий рендер GUI и CLI и локальная агентская интеграция через MCP.
+
+**Статус:** локальная бета для macOS 26+ на Apple silicon. [Демонстрация, архитектура и результаты проверок](https://github.com/armanfightman/Atelier-Showcase).
 
 ### [SGQuietSentinel (SGQS)](https://github.com/armanfightman/SGQuietSentinel-Showcase)
 **Windows · C# · .NET 8 · WinUI 3**
@@ -27,7 +34,7 @@
 
 ## Технологии и инструменты
 
-`C#` · `.NET 8` · `WinUI 3` · `Unity` · `TypeScript` · `Next.js` · `React` · `Node.js` · `Git` · `GitHub` · `MSTest`
+`C#` · `.NET 8` · `WinUI 3` · `Unity` · `TypeScript` · `Next.js` · `React` · `Node.js` · `Git` · `GitHub` · `MSTest` · `Swift` · `SwiftUI` · `AppKit` · `WebKit` · `Konva` · `MCP`
 
 ## Подход к работе
 
