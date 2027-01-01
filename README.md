@@ -2,9 +2,23 @@
 
 # Arman Takhmazyan
 
-I build macOS and Windows apps and web tools. My projects explore how to preserve edits, explain performance problems and keep orders consistent when requests overlap.
+I build apps for macOS, Windows and the web. I also maintain open source tools for analyzing multiplayer simulations and testing network routing rules offline.
 
-[Portfolio](https://arman-takhmazyan.vercel.app/) · [Atelier](https://github.com/armanfightman/Atelier-Showcase) · [SG Quiet Sentinel](https://github.com/armanfightman/SGQuietSentinel-Showcase) · [VORS](https://github.com/armanfightman/VORS-Showcase)
+[Portfolio](https://arman-takhmazyan.vercel.app/) · [KSP Co-op Lab](https://github.com/armanfightman/ksp-coop-lab) · [XT12 Enhanced](https://github.com/armanfightman/xt12-enhanced) · [Atelier](https://github.com/armanfightman/Atelier-Showcase) · [SG Quiet Sentinel](https://github.com/armanfightman/SGQuietSentinel-Showcase) · [VORS](https://github.com/armanfightman/VORS-Showcase)
+
+## Open source
+
+### [KSP Co-op Lab](https://github.com/armanfightman/ksp-coop-lab) · Python and C#
+
+When two spacecraft dock, which client takes over the physics simulation? I built tools to investigate those handoffs in Kerbal Space Program 1. You can replay recorded measurements from ten attempts, including five that failed, and compare what each client saw. The Python checks run without the game. Separate regression tests cover two Luna Multiplayer issues.
+
+[Reproduce the measurements](https://github.com/armanfightman/ksp-coop-lab/blob/main/docs/reproduce.md) · [Research findings](https://github.com/armanfightman/ksp-coop-lab/blob/main/docs/research.md) · [Linux and Windows checks](https://github.com/armanfightman/ksp-coop-lab/actions)
+
+### [XT12 Enhanced](https://github.com/armanfightman/xt12-enhanced) · Go and JavaScript
+
+An experimental routing extension for Asuswrt-Merlin on the ASUS ZenWiFi Pro XT12. The offline editor shows which rule wins when a device and a domain match several rules. You can try the examples in a browser without a router. The extension still needs testing on physical XT12 hardware.
+
+[Try the offline example](https://github.com/armanfightman/xt12-enhanced#quick-start) · [Lab checks](https://github.com/armanfightman/xt12-enhanced/actions)
 
 <a name="проекты"></a>
 
@@ -45,7 +59,7 @@ A private real-time strategy prototype. I’m working on how power supply, produ
 
 ## Tools
 
-I use Swift and AppKit on macOS, C# and WinUI on Windows, and TypeScript with React on the web. The three showcases above include screenshots, architecture notes and test results. Their application code is private.
+I use Python for research tools, Go for networking, Swift and AppKit on macOS, C# and WinUI on Windows, and TypeScript with React on the web. The three showcases above include screenshots, architecture notes and test results. Their application code is private.
 
 <a name="подход-к-работе"></a>
 
