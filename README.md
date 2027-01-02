@@ -2,6 +2,8 @@
 
 # Arman Takhmazyan
 
+**English** · [Русский](https://github.com/armanfightman/armanfightman/blob/main/README.ru.md)
+
 I build apps for macOS, Windows and the web. I also maintain open source tools for analyzing multiplayer simulations and testing network routing rules offline.
 
 [Portfolio](https://arman-takhmazyan.vercel.app/) · [KSP Co-op Lab](https://github.com/armanfightman/ksp-coop-lab) · [XT12 Enhanced](https://github.com/armanfightman/xt12-enhanced) · [Atelier](https://github.com/armanfightman/Atelier-Showcase) · [SG Quiet Sentinel](https://github.com/armanfightman/SGQuietSentinel-Showcase) · [VORS](https://github.com/armanfightman/VORS-Showcase)
